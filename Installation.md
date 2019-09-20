@@ -40,6 +40,7 @@ get ServiceMap from github and build it
     cd install
     # create virtuoso service on systemd
     sudo ./virtuoso-service-install.sh
+    sudo service virtuoso start    
 
     # create users for mysql (edit the file to change the password)
     sudo mysql < mysql-users.sql
