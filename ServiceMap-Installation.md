@@ -1,4 +1,3 @@
-# ServiceMap installation
 ## Install virtuoso
 install needed packages:
 
