@@ -52,3 +52,4 @@ edit the file servicemap.properties (if you changed the mysql password)
 
     # install
     sudo ./servicemap-install.sh
+
