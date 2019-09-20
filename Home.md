@@ -1,3 +1,3 @@
 Welcome to the servicemap wiki!
 
-* [Installation](installation)
+* [ServiceMap Installation](ServiceMap-installation)
