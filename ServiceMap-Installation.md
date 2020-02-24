@@ -63,4 +63,12 @@ This script works fully only on tomcat8, it
 
 Open http://localhost:8080/ServiceMap, in case of problems you can use http://localhost:8080/ServiceMap/conf.jsp (only from localhost or 192.168.0.x ip address) to see the configuration loaded
 
+## Loading custom/updated ontologies
 
+Ontologies used by servicemap are located in the ontologies directory, the *install/update-ontologies.sh* script loads on virtuoso all the ontologies listed in the file *install/ontologies.list*, all ontologies are loaded in a single graph named "http://www.disit.org/km4city/resource/Ontology", after loading all the ontologies in the graph it is executed the command "rdfs_rule_set ('urn:ontology', 'http://www.disit.org/km4city/resource/Ontology')" that prepare the inference model used by ServiceMap.
+
+To add a new ontology or change/update one already present you need to add its file on the ontology directory and then add or update the corresponding line in the *ontologies.list* file and then execute the *update-ontologies.sh* script.
+
+## Notes on using custom ontologies
+
+The queries performed by SerivceMap use virtuoso inference when searching for services based on categories, for performance reasons the SPARQL queries performed by ServiceMap use inference explicitly with the *option(inference "urn:ontology")* syntax extension only when searching for a generic km4c:Service or when searching using a MacroClass (the classes that are direct son of ServiceClass). 
