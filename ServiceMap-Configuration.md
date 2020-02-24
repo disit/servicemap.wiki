@@ -17,6 +17,7 @@ This file is located in the $TOMCAT_HOME/servicemap/servicemap.properties
 |iotCheckerPassword||is a very complex hex string that should be passed as apikey parameter to avoid iot check control|
 |iotCacheMaxTime|600|number of seconds a type of access of a specific serviceuri (public or private) is cached before reevaluating it|
 |datamanagerEndpoint|http://localhost:8080/datamanager/api/|url to datamanager endpoint|
+|...|...|...|
 
 ## ServiceMapping table
 This table is used in the api for lookup of a single service uri to retrieve all the data associated with this specific service uri. This table contains:
