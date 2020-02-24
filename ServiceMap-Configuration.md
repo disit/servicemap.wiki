@@ -36,3 +36,14 @@ a lower value|
 
 The mapping is retrieved using all the classes of a service uri (with inference enabled) and retieving from the table the one with lower priority value. For the realtime query to retrive data give precedence to serviceRealTimeSolrQuery then 
 serviceRealTimeSqlQuery and finally serviceRealTimeSparqlQuery.
+
+## ServiceCategory_menu_NEW table
+This table is used to build the categories menu in the ServiceMap UI, the fields are the following:
+
+|field|description|
+|-----|-----------|
+|SubClass|name of the km4city class (e.g. Waste_container)|
+|MacroClass|name of the km4city macro class of the SubClass (e.g. Environment)|
+|typeOfService|can be Service or T_Service, Service for Service tab and T_Service for Transversal tab|
+|Visible|it can be 0=not visible or 1=visible|
+|icon|filename prefix used for the icon of the class|
